@@ -1,4 +1,4 @@
-const TMDB_KEY = "YOUR_TMDB_KEY";
+const TMDB_KEY = "c606b61c87f5919f28347174b44fcdb5";
 const BASE = "https://animotvslash.org";
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 
