@@ -1,0 +1,13 @@
+{
+  "id": "animotvslash",
+  "name": "Animotvslash",
+  "description": "Anime mirrors from animotvslash",
+  "version": "1.0.0",
+  "author": "you",
+  "supportedTypes": ["tv"],
+  "filename": "providers/animotvslash.js",
+  "enabled": true,
+  "contentLanguage": ["en", "ja"],
+  "formats": ["m3u8", "mp4"],
+  "supportsExternalPlayer": true
+}
